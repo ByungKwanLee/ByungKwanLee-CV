@@ -386,7 +386,7 @@
 \begin{minipage}[t]{0.66\textwidth}
 \vspace{0pt}
 \begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
-\labelhl{Overall} & {\color{accentDark}\textbf{21}} Accepts~$\cdot$~{\color{accentDark}\textbf{6}} Pending~$\cdot$~{\color{accentDark}\textbf{6}} Tech Reports \\
+\labelhl{Overall} & {\color{accentDark}\textbf{21}} Accepts~$\cdot$~{\color{accentDark}\textbf{7}} Pending~$\cdot$~{\color{accentDark}\textbf{6}} Tech Reports \\
 \labelhl{CV} & {\color{accentDark}\textbf{5}} CVPR~$\cdot$~{\color{accentDark}\textbf{2}} ICCV~$\cdot$~{\color{accentDark}\textbf{3}} ECCV~$\cdot$~{\color{accentDark}\textbf{1}} ICIP \\
 \labelhl{ML} & {\color{accentDark}\textbf{6}} NeurIPS~$\cdot$~{\color{accentDark}\textbf{1}} ICLR \\
 \labelhl{NLP} & {\color{accentDark}\textbf{1}} ACL~$\cdot$~{\color{accentDark}\textbf{1}} EMNLP \\
@@ -400,7 +400,7 @@
 \begin{tikzpicture}
   \def\outerR{1.35}
   \def\innerR{0.83}
-  \pgfmathsetmacro{\majorSweep}{60.6*3.6}
+  \pgfmathsetmacro{\majorSweep}{58.8*3.6}
   \pgfmathsetmacro{\majorEnd}{90-\majorSweep}
 
   \fill[accentDark!85] (0,0) -- (90:\outerR)
@@ -414,14 +414,14 @@
     arc[start angle=-270, end angle=\majorEnd, radius=\innerR] -- cycle;
 
   \fill[white] (0,0) circle (\innerR);
-  \node[font=\bfseries\small\color{accentDark}] at (0,0.10) {61\%};
+  \node[font=\bfseries\small\color{accentDark}] at (0,0.10) {59\%};
   \node[font=\tiny\color{mutedGray}, align=center] at (0,-0.26) {First \& Lead\\Author};
 \end{tikzpicture}
 \\[-0.1mm]
 {\scriptsize
 \begin{tabular}{@{}l@{}}
-\textcolor{accentDark}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{61\%}}~(20/33) First \& Lead Author\\
-\textcolor{accentColor}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{39\%}}~(13/33) Co-Author
+\textcolor{accentDark}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{59\%}}~(20/34) First \& Lead Author\\
+\textcolor{accentColor}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{41\%}}~(14/34) Co-Author
 \end{tabular}
 }
 \end{minipage}
@@ -430,6 +430,15 @@
 
 \small{
 \begin{enumerate}[leftmargin=2.2em, labelsep=0.6em, align=left, itemindent=0em, label={\color{accentDark}\textbf{\arabic*.}}]
+
+\item \textbf{Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients}
+\\\vspace{1mm}\underline{Byung-Kwan Lee}, Ximing Lu, Shizhe Diao, Minki Kang, Saurav Muralidharan, Karan Sapra, Andrew Tao, Yu-Chiang Frank Wang, Ryo Hachiuma
+\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2606.18216}{Paper}][\href{https://byungkwanlee.github.io/ZPPO-page/}{Project}]
+\\\vspace{2mm}U.S. Patent Application Filed (Non-Provisional), NVIDIA Research
+
+\item \textbf{ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression}
+\\\vspace{1mm}Daehyeon Choi, Sangwoo Youn, Chanho Park, Jaihoon Kim, Phillip Y. Lee, \underline{Byung-Kwan Lee}, Minhyuk Sung
+\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2611.41446}{Paper}][\href{https://resque-streaming-kv.github.io/}{Project}][\href{https://github.com/KAIST-Visual-AI-Group/ReSQue}{Code}]
 
 \item \textbf{Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI}
 \\\vspace{1mm}NVIDIA (Contributors including \underline{Byung-Kwan Lee})
@@ -443,11 +452,6 @@
 \\\vspace{1mm}Minki Kang, Ryo Hachiuma, Shaokun Zhang, Subhashree Radhakrishnan, Yonggan Fu, Jindong Jiang, Mingjie Liu, Ehsan Hosseini-Asl, Yi Dong, Yu-Chiang Frank Wang, \underline{Byung-Kwan Lee}
 \\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2609.39982}{Paper}][\href{https://byungkwanlee.github.io/MidHarness-page/}{Project}]
 \\\vspace{2mm}U.S. Patent Application Filed (Provisional), NVIDIA Research
-
-\item \textbf{Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients}
-\\\vspace{1mm}\underline{Byung-Kwan Lee}, Ximing Lu, Shizhe Diao, Minki Kang, Saurav Muralidharan, Karan Sapra, Andrew Tao, Yu-Chiang Frank Wang, Ryo Hachiuma
-\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2606.18216}{Paper}][\href{https://byungkwanlee.github.io/ZPPO-page/}{Project}]
-\\\vspace{2mm}U.S. Patent Application Filed (Non-Provisional), NVIDIA Research
 
 \item \textbf{EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation}
 \\\vspace{1mm}Zeru Shi*, Jindong Jiang*, Ryo Hachiuma, Yonggan Fu, \underline{Byung-Kwan Lee}, Peter Belcak, Saurav Muralidharan, Ayush Agarwal, Ruixiang Tang, Ambrish Dantrey, Pavlo Molchanov, Anjul Patney, Subhashree Radhakrishnan
