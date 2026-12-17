@@ -316,7 +316,7 @@
       \item \leadRole{LEAD}~\href{https://byungkwanlee.github.io/ZPPO-page/}{\textbf{ZPPO: Zone of Proximal Policy Optimization}} \,{\footnotesize\color{accentDark}[\textsc{Completed}]}\, \textit{\color{mutedGray}\small RL post-training that keeps the teacher inside the prompt rather than the policy gradient, using BCQ/NCQ question reformulations and a prompt replay buffer to lift small students on hard questions without policy drift.}
         \\[0.4mm]\hspace*{-1mm}\reviewbadge{Under Review}~\patentbadge{U.S. Non-Provisional Patent Filed}        \vspace{1.2mm}
       \item \leadRole{LEAD}~\href{https://byungkwanlee.github.io/MidHarness-page/}{\textbf{Mid-Harness: Scaling Actions Between Model and Harness}} \,{\footnotesize\color{accentDark}[\textsc{Completed}]}\, \textit{\color{mutedGray}\small Action-level test-time scaling for terminal agents that samples and verifies candidate commands at the model--harness boundary before execution, lifting trajectory success without changing the generator or harness.}
-        \\[0.4mm]\hspace*{-1mm}\reviewbadge{Under Review}~\provisionalbadge{U.S. Provisional Patent Filed}~\techbadge{Internal Tech Transfer}        \vspace{1.2mm}
+        \\[0.4mm]\hspace*{-1mm}\venuebadge{ICLR 2027}~\provisionalbadge{U.S. Provisional Patent Filed}~\techbadge{Internal Tech Transfer}        \vspace{1.2mm}
       \item \leadRole{LEAD}~\href{https://byungkwanlee.github.io/AXPO-page/}{\textbf{AXPO: Agent eXplorative Policy Optimization}} \,{\footnotesize\color{accentDark}[\textsc{Completed}]}\, \textit{\color{mutedGray}\small Agentic RL training that recovers tool usage through tool-call resampling, improving multimodal reasoning performance against larger baselines.}
         \\[0.4mm]\hspace*{-1mm}\venuebadge{NeurIPS 2026}~\patentbadge{U.S. Non-Provisional Patent Filed}~\techbadge{Internal Tech Transfer}
         \vspace{1.2mm}
@@ -386,9 +386,9 @@
 \begin{minipage}[t]{0.66\textwidth}
 \vspace{0pt}
 \begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
-\labelhl{Overall} & {\color{accentDark}\textbf{21}} Accepts~$\cdot$~{\color{accentDark}\textbf{8}} Pending~$\cdot$~{\color{accentDark}\textbf{6}} Tech Reports \\
+\labelhl{Overall} & {\color{accentDark}\textbf{26}} Accepts~$\cdot$~{\color{accentDark}\textbf{5}} Pending~$\cdot$~{\color{accentDark}\textbf{6}} Tech Reports \\
 \labelhl{CV} & {\color{accentDark}\textbf{5}} CVPR~$\cdot$~{\color{accentDark}\textbf{2}} ICCV~$\cdot$~{\color{accentDark}\textbf{3}} ECCV~$\cdot$~{\color{accentDark}\textbf{1}} ICIP \\
-\labelhl{ML} & {\color{accentDark}\textbf{6}} NeurIPS~$\cdot$~{\color{accentDark}\textbf{1}} ICLR \\
+\labelhl{ML} & {\color{accentDark}\textbf{6}} NeurIPS~$\cdot$~{\color{accentDark}\textbf{6}} ICLR \\
 \labelhl{NLP} & {\color{accentDark}\textbf{1}} ACL~$\cdot$~{\color{accentDark}\textbf{1}} EMNLP \\
 \labelhl{Journal} & {\color{accentDark}\textbf{1}} Pattern Recognition \\
 \labelhl{In Progress} & {\color{accentDark}\textbf{14}} On-going Projects \\
@@ -400,7 +400,7 @@
 \begin{tikzpicture}
   \def\outerR{1.35}
   \def\innerR{0.83}
-  \pgfmathsetmacro{\majorSweep}{57.1*3.6}
+  \pgfmathsetmacro{\majorSweep}{54.1*3.6}
   \pgfmathsetmacro{\majorEnd}{90-\majorSweep}
 
   \fill[accentDark!85] (0,0) -- (90:\outerR)
@@ -414,14 +414,14 @@
     arc[start angle=-270, end angle=\majorEnd, radius=\innerR] -- cycle;
 
   \fill[white] (0,0) circle (\innerR);
-  \node[font=\bfseries\small\color{accentDark}] at (0,0.10) {57\%};
+  \node[font=\bfseries\small\color{accentDark}] at (0,0.10) {54\%};
   \node[font=\tiny\color{mutedGray}, align=center] at (0,-0.26) {First \& Lead\\Author};
 \end{tikzpicture}
 \\[-0.1mm]
 {\scriptsize
 \begin{tabular}{@{}l@{}}
-\textcolor{accentDark}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{57\%}}~(20/35) First \& Lead Author\\
-\textcolor{accentColor}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{43\%}}~(15/35) Co-Author
+\textcolor{accentDark}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{54\%}}~(20/37) First \& Lead Author\\
+\textcolor{accentColor}{\rule{0.72ex}{0.72ex}}\hspace{0.42em}{\color{accentDark}\textbf{46\%}}~(17/37) Co-Author
 \end{tabular}
 }
 \end{minipage}
@@ -453,24 +453,32 @@
 \\\vspace{1mm}Changyu Lee, \underline{Byung-Kwan Lee}, Kanghoon Yoon
 \\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2610.16326}{Paper}][\href{https://sail-knu.github.io/Imitation-Learning-of-Avoidance-Modes-for-Computationally-Efficient-MM-MPC/}{Project}]
 
+\item \textbf{When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models}
+\\\vspace{1mm}Seonghoon Yu, Dongwon Kim, HyungRok Jung, Yoonjae Baek, \underline{Byung-Kwan Lee}, Suha Kwak, Jeany Son
+\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2610.05719}{Paper}][\href{https://github.com/Seonghoon-Yu/RACE-VLA}{Code}]
+
 \item \textbf{Mid-Harness: Scaling Actions Between Model and Harness for Terminal Agents}
 \\\vspace{1mm}Minki Kang, Ryo Hachiuma, Shaokun Zhang, Subhashree Radhakrishnan, Yonggan Fu, Jindong Jiang, Mingjie Liu, Ehsan Hosseini-Asl, Yi Dong, Yu-Chiang Frank Wang, \underline{Byung-Kwan Lee}
-\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2609.39982}{Paper}][\href{https://byungkwanlee.github.io/MidHarness-page/}{Project}]
+\\\vspace{2mm}International Conference on Learning Representations (ICLR), 2027 [\href{https://arxiv.org/abs/2609.39982}{Paper}][\href{https://byungkwanlee.github.io/MidHarness-page/}{Project}]
 \\\vspace{2mm}U.S. Patent Application Filed (Provisional), NVIDIA Research
+
+\item \textbf{Benchmarking Tool-Dependent Safety in Agentic Vision-Language Models}
+\\\vspace{1mm}Yusuke Hirota, Rikiya Takehi, Dan Zhao, \underline{Byung-Kwan Lee}, Yu-Chiang Frank Wang, Shaona Ghosh, Ryo Hachiuma
+\\\vspace{2mm}International Conference on Learning Representations (ICLR), 2027 [\href{https://openreview.net/forum?id=JYmXcExOh6}{Paper}]
 
 \item \textbf{EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation}
 \\\vspace{1mm}Zeru Shi*, Jindong Jiang*, Ryo Hachiuma, Yonggan Fu, \underline{Byung-Kwan Lee}, Peter Belcak, Saurav Muralidharan, Ayush Agarwal, Ruixiang Tang, Ambrish Dantrey, Pavlo Molchanov, Anjul Patney, Subhashree Radhakrishnan
-\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2610.17560}{Paper}][\href{https://research.nvidia.com/labs/lpr/edge-wise/}{Project}]
+\\\vspace{2mm}International Conference on Learning Representations (ICLR), 2027 [\href{https://arxiv.org/abs/2610.17560}{Paper}][\href{https://research.nvidia.com/labs/lpr/edge-wise/}{Project}]
 \\\vspace{2mm}U.S. Patent Application Filed (Provisional), NVIDIA Research
 
 \item \textbf{When Do We Need On-Policy Distillation? Distilling on Offline Student Rollouts Is Often Better}
 \\\vspace{1mm}Siyan Zhao*, Yonggan Fu*, Jindong Jiang, Shih-Yang Liu, Song Bian, \underline{Byung-Kwan Lee}, Sharath Turuvekere Sreenivas, Wenliang Dai, Hanrong Ye, Aditya Grover, Pavlo Molchanov
-\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2610.11291}{Paper}]
+\\\vspace{2mm}International Conference on Learning Representations (ICLR), 2027 [\href{https://arxiv.org/abs/2610.11291}{Paper}]
 \\\vspace{2mm}U.S. Patent Application Filed (Provisional), NVIDIA Research
 
-\item \textbf{When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models}
-\\\vspace{1mm}Seonghoon Yu, Dongwon Kim, HyungRok Jung, Yoonjae Baek, \underline{Byung-Kwan Lee}, Suha Kwak, Jeany Son
-\\\vspace{2mm}Under Review [\href{https://arxiv.org/abs/2610.05719}{Paper}][\href{https://github.com/Seonghoon-Yu/RACE-VLA}{Code}]
+\item \textbf{Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents}
+\\\vspace{1mm}Jiwan Kim, Kibum Kim, \underline{Byung-Kwan Lee}, Chanyoung Park
+\\\vspace{2mm}International Conference on Learning Representations (ICLR), 2027 [\href{https://openreview.net/forum?id=avL29Lomou}{Paper}]
 
 \item \textbf{Agent eXplorative Policy Optimization for Multimodal Agentic Reasoning}
 \\\vspace{1mm}Minki Kang, Shizhe Diao, Ryo Hachiuma, Sung Ju Hwang, Pavlo Molchanov, Yu-Chiang Frank Wang, \underline{Byung-Kwan Lee}
